@@ -1,0 +1,42 @@
+{
+  "n": 36,
+  "k": 14,
+  "d": 9,
+  "q": 5,
+  "field": "GF(25)",
+  "primitive_poly": "a^2 + 4a + 2 over GF(5)",
+  "hermitian_conjugation": "x^5",
+  "alphabet": "0123456789abcdefghijklmno",
+  "pure": true,
+  "construction": "GF(25)-linear quasi-cyclic (m=3, L=12, e=0, gamma=1, ngen=1)",
+  "m": 3,
+  "L": 12,
+  "e": 0,
+  "gamma": "1",
+  "beta": null,
+  "ngen": 1,
+  "generators": [
+    [
+      "gn9cllg54m2a",
+      "7n7500000kdb",
+      "g8a3d1e7eja5"
+    ]
+  ],
+  "G": [
+    "10000000000mjnmg9i3a2d6c204no0gjo5f3",
+    "01000000000iiabe677jl7e8e2mkmohmihj9",
+    "00100000000393d6nkdodjak3ef7hmjije0k",
+    "00010000000j3khfj4l8n919o3c6kh4m64j1",
+    "000010000006gf1lkf730860noh49klbkmmm",
+    "0000010000012bggj32bggj3an0ci9an0ci9",
+    "000000100008e9j0c10he8a77ao7iiil4kmf",
+    "00000001000c1ig2aece697d97i38i1cm6b8",
+    "000000001002cgflil8kfd1le9j868n0f1n5",
+    "00000000010bil2ddckdlo176e63f61fc5lm",
+    "00000000001ok1fn8c9igbm206kj0f2jhlci"
+  ],
+  "witness": "0000100005009000085010000g00b00c0000",
+  "witness_weight": 9,
+  "prover_method": "split-point shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}

@@ -1,0 +1,39 @@
+{
+  "n": 33,
+  "k": 15,
+  "d": 8,
+  "q": 7,
+  "field": "GF(49)",
+  "primitive_poly": "a^2 + 6a + 3 over GF(7)",
+  "hermitian_conjugation": "x^7",
+  "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
+  "pure": true,
+  "construction": "GF(49)-linear bordered quasi-cyclic (m=2, L=16, e=1, gamma=1, beta=K, ngen=1)",
+  "m": 2,
+  "L": 16,
+  "e": 1,
+  "gamma": "1",
+  "beta": "K",
+  "ngen": 1,
+  "generators": [
+    [
+      "leuhz8IvaMAFyrt9",
+      "pdx5u9DtDfrCjocG"
+    ]
+  ],
+  "G": [
+    "100000000lhAJ9DGtGqshbEl6gCeH50G6",
+    "010000000q894emsup50f0vaesm4ht5J3",
+    "001000000ftE4gb32bLDariKC34i6otsc",
+    "000100000zrqaxbwKnJcIEj4GKHbA5o1E",
+    "000010000tEdIGskJ6bgaqaMtnowBI5x4",
+    "000001000wnAoa6AB48saMjzcAG8reIdA",
+    "000000100oCrp94L2tIEFl6Am5h9kHeAF",
+    "000000010jC4mcIsxxuw5DgiyyvbG2HJ9",
+    "000000001fmeMF2p276fza1vKg3rd02oD"
+  ],
+  "witness": "0000001q0Lo000Kw000e00H0000000000",
+  "witness_weight": 8,
+  "prover_method": "shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}

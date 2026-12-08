@@ -1,0 +1,38 @@
+{
+  "n": 21,
+  "k": 5,
+  "d": 8,
+  "q": 7,
+  "field": "GF(49)",
+  "primitive_poly": "a^2 + 6a + 3 over GF(7)",
+  "hermitian_conjugation": "x^7",
+  "alphabet": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLM",
+  "pure": true,
+  "construction": "GF(49)-linear bordered quasi-twisted (m=2, L=10, e=1, gamma=6, beta=K, ngen=1)",
+  "m": 2,
+  "L": 10,
+  "e": 1,
+  "gamma": "6",
+  "beta": "K",
+  "ngen": 1,
+  "generators": [
+    [
+      "4vbIF5gfkL",
+      "04B3gKpsf0"
+    ]
+  ],
+  "G": [
+    "1000000aif0MMsAbM58EG",
+    "0100000i9l0Lr3DMDDqiw",
+    "0010000EGq0HCrKtDcMmo",
+    "0001000rzt0jKm2uw09tn",
+    "0000100q7E09medrE4K1C",
+    "0000010s9C06418sfd9FH",
+    "0000001fCa0HqKcH6dz8i",
+    "00000000001a6K1a6K1at"
+  ],
+  "witness": "0000A0usq0z0b0000001B",
+  "witness_weight": 8,
+  "prover_method": "shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}

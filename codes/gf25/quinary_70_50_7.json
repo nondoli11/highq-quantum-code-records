@@ -1,0 +1,45 @@
+{
+  "n": 70,
+  "k": 50,
+  "d": 7,
+  "q": 5,
+  "field": "GF(25)",
+  "primitive_poly": "a^2 + 4a + 2 over GF(5)",
+  "hermitian_conjugation": "x^5",
+  "alphabet": "0123456789abcdefghijklmno",
+  "pure": true,
+  "construction": "GF(25)-linear quasi-cyclic (m=7, L=10, e=0, gamma=1, ngen=1)",
+  "m": 7,
+  "L": 10,
+  "e": 0,
+  "gamma": "1",
+  "beta": null,
+  "ngen": 1,
+  "generators": [
+    [
+      "bebh57j0k2",
+      "657k3b70n7",
+      "fhc6k2fcfi",
+      "4j98fh9kc1",
+      "60008k0j00",
+      "60a10k0gh0",
+      "gk4gm6a48l"
+    ]
+  ],
+  "G": [
+    "1000000000jof3f6k083h33hiedke2o95l9mb0293l0ae2mok29l52mln6ic1hk7d1d170",
+    "01000000003jof3f6k082h33hiedke9o95l9mb0223l0ae2mokc9l52mln6i01hk7d1d17",
+    "001000000083jof3f6k0e2h33hiedk29o95l9mb0k23l0ae2moic9l52mln6701hk7d1d1",
+    "0001000000083jof3f6kke2h33hied029o95l9mbok23l0ae2m6ic9l52mln1701hk7d1d",
+    "0000100000k083jof3f6dke2h33hieb029o95l9mmok23l0ae2n6ic9l52mld1701hk7d1",
+    "00000100006k083jof3fedke2h33himb029o95l92mok23l0aeln6ic9l52m1d1701hk7d",
+    "0000001000f6k083jof3iedke2h33h9mb029o95le2mok23l0amln6ic9l52d1d1701hk7",
+    "00000001003f6k083jofhiedke2h33l9mb029o95ae2mok23l02mln6ic9l57d1d1701hk",
+    "0000000010f3f6k083jo3hiedke2h35l9mb029o90ae2mok23l52mln6ic9lk7d1d1701h",
+    "0000000001of3f6k083j33hiedke2h95l9mb029ol0ae2mok23l52mln6ic9hk7d1d1701"
+  ],
+  "witness": "00l0g0000010000000000000d00e00000000000000000i0000000000000000b0000000",
+  "witness_weight": 7,
+  "prover_method": "shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}

@@ -1,0 +1,38 @@
+{
+  "n": 20,
+  "k": 4,
+  "d": 8,
+  "q": 8,
+  "field": "GF(64)",
+  "primitive_poly": "a^6 + a^4 + a^3 + a + 1 over GF(2)",
+  "hermitian_conjugation": "x^8",
+  "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_",
+  "pure": true,
+  "construction": "GF(64)-linear quasi-cyclic (m=2, L=10, e=0, gamma=1, ngen=1)",
+  "m": 2,
+  "L": 10,
+  "e": 0,
+  "gamma": "1",
+  "beta": null,
+  "ngen": 1,
+  "generators": [
+    [
+      "9xzoIIb6WQ",
+      "LAEzGYT0xa"
+    ]
+  ],
+  "G": [
+    "100000001F4WmpjtoaYC",
+    "01000000FFm-76PdEq0z",
+    "00100000F11APniJU8GV",
+    "0001000010RXwgSRXwgS",
+    "0000100001SRXwgSRXwg",
+    "000001001FkyhINTk_3s",
+    "00000010FFAKRTuTaeRS",
+    "00000001F1WmpjtoaYC4"
+  ],
+  "witness": "On90010Q900000000R0y",
+  "witness_weight": 8,
+  "prover_method": "split-point shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}

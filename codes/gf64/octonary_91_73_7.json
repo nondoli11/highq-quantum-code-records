@@ -1,0 +1,44 @@
+{
+  "n": 91,
+  "k": 73,
+  "d": 7,
+  "q": 8,
+  "field": "GF(64)",
+  "primitive_poly": "a^6 + a^4 + a^3 + a + 1 over GF(2)",
+  "hermitian_conjugation": "x^8",
+  "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_",
+  "pure": true,
+  "construction": "GF(64)-linear quasi-cyclic (m=7, L=13, e=0, gamma=1, ngen=1)",
+  "m": 7,
+  "L": 13,
+  "e": 0,
+  "gamma": "1",
+  "beta": null,
+  "ngen": 1,
+  "generators": [
+    [
+      "LC57Rza9fT94Y",
+      "I86Hl9og1j-n1",
+      "oPikUsgttieGW",
+      "RrEkUFQz5RSX2",
+      "baxcoyuXTOuKu",
+      "JKiO41IAhYmnD",
+      "3K3MN2mQIQoV7"
+    ]
+  ],
+  "G": [
+    "10000000014m4-hKk0aSksOsxLYd5ZdL6LYsIrD5C8e-eAuTN0dU4JwVf6LeoLvefXLMlmtiEWJiSovohyVlA-fiL7p",
+    "0100000004HfW0aWQkcFIRDjtqp8p_9eD9hNbh1AriUze07NQNg4vJMTDn93DzSlw0kMS21nKutL7vwSesRL7VilZ9c",
+    "001000000WoLVgzdBQfIaxPabKhFUv3g5kZ2vtAIB2g0x4pJlQh5CtxPxWIFSkkQ9eZsTOBnhbs7XOrbXjvGvPvSCks",
+    "000100000V7NozHmaBonHO4brtxYtmmHpNVVMaQzWUO3QGqq_lJDk7v2SYo8KE1qV8wGguxszakBVwPkUsKbxGS4EAg",
+    "000010000owwo1-MaanabshZ40wCrb75B6tu2yYQ9nGkDqyG-_Oww1KY-6NyAXGF8Nz2sNjGzYB5TTqRjNjoBDitncw",
+    "000001000oN7Vs2v2aUdm25C2n2DRdIoV-cGbewjkO_cWZOOQ-8njLIFUapP-__UpmY5aB26RYDWJVasOaCBSzn72PM",
+    "000000100VLoWODFw2C6aCzvTGBBrrk0hDFQ4u59Vx2MyBJVqQtkKcRhA7sf2iGbRFYHP1e_AKfmu8v_DFTGWruCL4T",
+    "000000010WfH4EbEaw5ujDEKn-ltT_9Dj8dcqMPu8ezSGGu7dqcOjQEKDdamsX_M3PiwQT8ObxQP4dEc280My-J8lOx",
+    "0000000014m41hKk0aSksOsxL-d5ZdL6LYsIrDYC8e-eAuTN0dU5JwVf6LeoLvef4LMlmtiEWJiSoXohyVlA-fiL7pv"
+  ],
+  "witness": "00000000W0000000000U0000000g00n000000000000000001X000000W0000000000000000000000000000000000",
+  "witness_weight": 7,
+  "prover_method": "split-point shift-quotient MITM",
+  "zero_sym_crosscheck": false
+}
